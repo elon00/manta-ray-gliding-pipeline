@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms manta_ray_gliding_pipeline_reentrancy_blocked
+#print axioms manta_ray_gliding_pipeline_underpaid_rejected
+#print axioms manta_ray_gliding_pipeline_zero_owner_rejected
+#print axioms manta_ray_gliding_pipeline_mint_preserves_cap
+#print axioms manta_ray_gliding_pipeline_mint_conserves_supply_diff
+end LeanVerify
